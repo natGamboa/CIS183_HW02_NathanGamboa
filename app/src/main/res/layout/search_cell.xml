@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_fname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="18dp"
+        android:layout_marginTop="16dp"
+        android:text="fname"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_major"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="major"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_searchCell_email"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_searchCell_email" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_email"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="email"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_searchCell_username"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_searchCell_username" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_gpa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="51dp"
+        android:text="gpa"
+        app:layout_constraintBaseline_toBaselineOf="@+id/tv_v_searchCell_age"
+        app:layout_constraintStart_toEndOf="@+id/tv_v_searchCell_username" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_username"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="username"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_searchCell_lname"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_searchCell_lname" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_lname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="lname"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_searchCell_fname"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_searchCell_fname" />
+
+    <TextView
+        android:id="@+id/tv_v_searchCell_age"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="age"
+        app:layout_constraintStart_toStartOf="@+id/tv_v_searchCell_major"
+        app:layout_constraintTop_toBottomOf="@+id/tv_v_searchCell_major" />
+</androidx.constraintlayout.widget.ConstraintLayout>
